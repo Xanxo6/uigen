@@ -66,9 +66,9 @@ export function MainContent({ user, project }: MainContentProps) {
                       setActiveView(v as "preview" | "code")
                     }
                   >
-                    <TabsList className="bg-white/70 border border-orange-200/60 p-0.5 h-9 shadow-sm">
-                      <TabsTrigger value="preview" className="data-[state=active]:bg-white data-[state=active]:text-orange-700 data-[state=active]:shadow-sm text-neutral-500 px-4 py-1.5 text-sm font-medium transition-all">Preview</TabsTrigger>
-                      <TabsTrigger value="code" className="data-[state=active]:bg-white data-[state=active]:text-orange-700 data-[state=active]:shadow-sm text-neutral-500 px-4 py-1.5 text-sm font-medium transition-all">Code</TabsTrigger>
+                    <TabsList className="bg-orange-100/60 border border-orange-200 p-0.5 h-9 shadow-sm">
+                      <TabsTrigger value="preview" className="data-[state=active]:bg-white data-[state=active]:text-orange-700 data-[state=active]:shadow-md data-[state=active]:border-orange-200 data-[state=inactive]:text-neutral-400 data-[state=inactive]:hover:text-neutral-600 px-5 py-1.5 text-sm font-semibold transition-all duration-150">Preview</TabsTrigger>
+                      <TabsTrigger value="code" className="data-[state=active]:bg-white data-[state=active]:text-orange-700 data-[state=active]:shadow-md data-[state=active]:border-orange-200 data-[state=inactive]:text-neutral-400 data-[state=inactive]:hover:text-neutral-600 px-5 py-1.5 text-sm font-semibold transition-all duration-150">Code</TabsTrigger>
                     </TabsList>
                   </Tabs>
                   <HeaderActions user={user} projectId={project?.id} />
