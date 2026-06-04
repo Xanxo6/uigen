@@ -1,0 +1,17 @@
+CLAUDE.md
+README.md
+components.json
+dev-err.txt
+dev-out.txt
+next-env.d.ts
+next.config.ts
+node-compat.cjs
+node_modules/
+package-lock.json
+package.json
+postcss.config.mjs
+prisma/
+src/
+test.txt
+tsconfig.json
+vitest.config.mts
